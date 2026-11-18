@@ -1,98 +1,176 @@
-
-
-<img src="assets/header.svg" alt="PARTH.OS: Forward Deployed Engineer HUD" width="100%"/>
+<img src="assets/header.svg" alt="Parth Vaghasiya: Agentic AI Engineer, LLM applications, energy" width="100%"/>
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=02060f)](https://www.linkedin.com/in/https://www.linkedin.com/in/parth-vaghasiya-3181b6337//)
-[![Email](https://img.shields.io/badge/EMAIL-TRANSMIT-22d3ee?style=for-the-badge&logo=gmail&logoColor=white&labelColor=02060f)](parthvaghasiya6755@gmail.com)
-![Location](https://img.shields.io/badge/BASE-N%C3%9CRNBERG%2C%20DE-22d3ee?style=for-the-badge&labelColor=02060f)
+[![Portfolio](https://img.shields.io/badge/Portfolio-parth--vaghasiya.vercel.app-38bdf8?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0b1530)](https://parth-vaghasiya.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1530)](https://www.linkedin.com/in/parth-vaghasiya-3181b6337)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-5eead4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1530)](mailto:Parthvaghasiya1711@gmail.com)
+
+![Location](https://img.shields.io/badge/📍%20Nürnberg,%20Germany-0b1530?style=flat-square)
+![Languages](https://img.shields.io/badge/🗣%20English%20C2%20·%20German%20B1%20·%20Hindi-0b1530?style=flat-square)
+![Looking for](https://img.shields.io/badge/🎯%20AI%20Engineer%20·%20Agentic%20AI%20·%20Forward%20Deployed-0b1530?style=flat-square)
 
 </div>
 
----
+## 👋 About me
 
-## `> SYSTEM BOOT`
+I'm a **Master's student in Smart Energy Systems** at Hochschule Ansbach with a **Bachelor's in Mechanical Engineering**. These days I build **agentic AI**: multi-agent workflows in LangGraph, external tools connected over **MCP**, and FastAPI backends. Then I deploy them publicly so people can actually use them.
 
-```text
-[ 0.001 ] kernel      : mechanical engineering fundamentals ........ loaded
-[ 0.412 ] runtime     : M.Sc. Smart Energy Systems (Hochschule Ansbach)
-[ 0.730 ] core        : python | sql | pandas | scikit-learn | tensorflow
-[ 1.105 ] interface   : streamlit dashboards, READMEs that actually explain things
-[ 1.480 ] agents      : langchain -> langgraph -> RAG on energy data .. in progress
-[ 1.900 ] directive   : take a messy real-world problem, ship a working solution
-[ 2.000 ] STATUS      : ONLINE. Open to Werkstudent / junior data & AI roles.
+I'm looking for an **entry-level role as AI Engineer, Agentic AI Engineer or Forward Deployed Engineer** in Germany. Bonus points if it touches the **energy sector**, where my domain background in photovoltaics and energy systems comes in.
+
+```python
+class Parth:
+    based_in   = "Nürnberg, DE"
+    studying   = "M.Sc. Smart Energy Systems @ Hochschule Ansbach"
+    builds     = ["multi-agent systems", "MCP servers", "RAG", "FastAPI backends"]
+    domain     = ["photovoltaics", "energy optimisation", "PV forecasting"]
+    principle  = "a deployed demo beats a perfect notebook"
 ```
 
-## `> WHO I AM`
+## 🔭 What I'm working on now
 
-I turn messy, real-world data into working tools. My background is **mechanical engineering**, my current field is **smart energy systems**, and my focus is **data science, ML and AI agents**. The role I'm building toward is **Forward Deployed Engineer**: sit close to a real problem, understand the domain, and ship something people actually use.
+- 🧪 **Evaluating agents properly:** adding LLM evaluation (LangSmith, RAGAS, DeepEval) to ResearchMind AI so output quality is measured, not guessed
+- ☀️ **Explainable PV forecasting:** short-term solar power forecasts with uncertainty estimates, plus an LLM layer that explains them in plain language
+- 🤖 **Next version of NEXUS:** moving my assistant onto an open agent runtime with free models
+- ☁️ **Learning AWS** (S3, EC2, Lambda) and improving my German
 
-| Module | Detail |
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔬 [ResearchMind AI](https://github.com/Parth6755/researchmind-ai)
+**Multi-agent deep research.** Specialised LangGraph agents research, gather and write the report; tools come in over MCP. FastAPI backend, React frontend, live on Render.
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-0b1530?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)
+![Live](https://img.shields.io/badge/●%20live%20on%20Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 [NEXUS AI](https://github.com/Parth6755/nexus-ai-chatbot)
+**Agentic chatbot that picks its own tools:** web search, live stocks and weather, or math from its own MCP server. Token streaming with a live tool-call timeline and SQLite chat memory.
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Live](https://img.shields.io/badge/●%20live%20on%20Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💸 [Expense Tracker MCP](https://github.com/Parth6755/expense-tracker-mcp)
+**My first remote MCP server.** Exposes expense logging and summaries as tools any MCP client (like Claude) can call.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP%20server-0b1530?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚗 [Car Price Prediction: full stack](https://github.com/Parth6755/car-price-prediction-full-stack-)
+**ML model behind a real API.** FastAPI `/predict` service plus a separate frontend, built to deploy as two Render services.
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>🧩 More ML and data projects</b> (click to expand)</summary>
+<br/>
+
+| Project | Result | Stack |
+|---|---|---|
+| [MNIST Digit Classification](https://github.com/Parth6755/mnist-digit-classification) | Perceptron **90.9%** → ANN **97.5%** → CNN **99.1%** test accuracy | TensorFlow, Keras |
+| [LSTM Next-Word Predictor](https://github.com/Parth6755/lstm-next-word-predictor) | 8,978-word vocabulary, deployed as an interactive app | TensorFlow, Streamlit |
+| [Heart Stroke Risk Predictor](https://github.com/Parth6755/heart-stroke-risk-predictor) | 5-model comparison, KNN at **85.3%**; fixed a feature-order bug with a saved column schema | scikit-learn, Streamlit |
+| [Ford Car Price Prediction](https://github.com/Parth6755/ford-car-price-prediction) | **R² 0.73 → 0.84** on ~18,000 UK listings via one-hot encoding | pandas, scikit-learn |
+| [Bank Churn Prediction](https://github.com/Parth6755/bank-churn-prediction) | Neural network on 10,000 customers | TensorFlow, Keras |
+| [Insurance Cost EDA](https://github.com/Parth6755/insurance-cost-eda) | Drivers of insurance charges with statistical testing | pandas, SciPy |
+| [FIFA World Cup 2026 Analysis](https://github.com/Parth6755/FIFA-World-Cup-2026-Player-Performance-Analysis) | Player performance analytics | pandas, Plotly |
+| **AURA AI** | Cleaned and analysed **300,000** Amazon Electronics reviews | Python, pandas |
+
+</details>
+
+## 🛠️ Tech stack
+
+**🤖 Agentic AI and GenAI**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=5eead4)
+![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-0b1530?style=for-the-badge&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG%20%2B%20Embeddings-0b1530?style=for-the-badge)
+![Tool Calling](https://img.shields.io/badge/Tool%20Calling-0b1530?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/Azure%20OpenAI-0078D4?style=for-the-badge&logo=openai&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith%20·%20RAGAS%20·%20DeepEval-0b1530?style=for-the-badge)
+
+**⚙️ Backend, deployment and data**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,react,sqlite,postgres,docker,aws,git,github,vercel&theme=dark" alt="Python, FastAPI, React, SQLite, SQL, Docker, AWS, Git, GitHub, Vercel"/>
+</p>
+
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![REST](https://img.shields.io/badge/REST%20APIs-0b1530?style=for-the-badge)
+
+**📊 Machine learning and visualisation**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-0b1530?style=for-the-badge)
+![TensorFlow](https://img.shields.io/badge/TensorFlow%20%2F%20Keras-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Transformers](https://img.shields.io/badge/LSTM%20·%20GRU%20·%20Transformer-0b1530?style=for-the-badge)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+**☀️ Energy domain**
+
+![Photovoltaics](https://img.shields.io/badge/Photovoltaics-facc15?style=for-the-badge&logoColor=black)
+![PVsyst](https://img.shields.io/badge/PVsyst-0b1530?style=for-the-badge)
+![PV*SOL](https://img.shields.io/badge/PV*SOL-0b1530?style=for-the-badge)
+![LabVIEW](https://img.shields.io/badge/LabVIEW-FFDB00?style=for-the-badge&logoColor=black)
+![Energy Optimisation](https://img.shields.io/badge/Energy%20System%20Optimisation-0b1530?style=for-the-badge)
+
+## 🎓 Background
+
+| Where | When and what |
 |---|---|
-| **Domain** | Energy systems, grids, renewables |
-| **Core skills** | Data analysis, ML modelling, dashboards, SQL |
-| **Next unlock** | LLM agents (LangGraph), RAG pipelines, evaluation |
-| **Languages** | English, Hindi, German (developing) |
+| 🎓 **M.Sc. Smart Energy Systems**, Hochschule Ansbach | 04/2024 – present · AI, energy-system optimisation, energy economics, PV |
+| 🛠️ **Product Developer**, Engineius Technologies | 2024 – 2025 · camera and sensor reader for hormone test strips; turned image data into 0–255 intensity arrays for evaluation |
+| ⚙️ **B.E. Mechanical Engineering**, Gujarat Technological University | 06/2019 – 05/2023 |
+| 📜 **EnergyNext Workshop**, Energy Economics | Feuchtwangen, Hochschule Ansbach |
 
-## `> ACTIVE MISSIONS`
-
-| # | Mission | What it does | Stack |
-|---|---|---|---|
-| 01 | [**MNIST Digit Classification**](https://github.com/YOUR_USERNAME/mnist-digit-classification) | Perceptron vs. ANN vs. CNN on held-out data: **90.9% -> 97.5% -> 99.1%** | TensorFlow, Keras |
-| 02 | **Stroke Risk Predictor** | Five-model comparison with a Streamlit app; fixed a train/inference column-order bug with a serialized `columns.pkl` | scikit-learn, Streamlit |
-| 03 | **Ford Car Price Prediction** | R² = 0.84 on ~18,000 UK listings; compared one-hot vs. label encoding | pandas, scikit-learn |
-| 04 | **Titanic Survival Classification** | SVM (RBF) best; caught a pandas `inplace fillna` bug that failed silently | pandas, scikit-learn |
-| 05 | **FIFA World Cup 2026 Analysis** | Player performance analytics | pandas, Plotly |
-| 06 | **Anime Analytics Dashboard** | Dark glassmorphism dashboard with interactive charts | Streamlit, Plotly |
-
-> Link each mission to its repo: replace the plain names above with `[name](https://github.com/YOUR_USERNAME/REPO)`.
-
-## `> TOOLKIT`
+## 📈 GitHub activity
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=22d3ee)
-![Pandas](https://img.shields.io/badge/pandas-0f172a?style=for-the-badge&logo=pandas&logoColor=22d3ee)
-![NumPy](https://img.shields.io/badge/NumPy-0f172a?style=for-the-badge&logo=numpy&logoColor=22d3ee)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0f172a?style=for-the-badge&logo=scikitlearn&logoColor=22d3ee)
-![XGBoost](https://img.shields.io/badge/XGBoost-0f172a?style=for-the-badge&logoColor=22d3ee)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0f172a?style=for-the-badge&logo=tensorflow&logoColor=22d3ee)
-![Plotly](https://img.shields.io/badge/Plotly-0f172a?style=for-the-badge&logo=plotly&logoColor=22d3ee)
-![Streamlit](https://img.shields.io/badge/Streamlit-0f172a?style=for-the-badge&logo=streamlit&logoColor=22d3ee)
-![SQL](https://img.shields.io/badge/SQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=22d3ee)
-![Git](https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=22d3ee)
+<img src="https://streak-stats.demolab.com?user=Parth6755&theme=tokyonight&hide_border=true&background=0b1530&ring=38bdf8&fire=facc15&currStreakLabel=5eead4" alt="GitHub streak" width="70%"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Parth6755&bg_color=0b1530&color=94a3b8&line=38bdf8&point=5eead4&area=true&area_color=38bdf8&hide_border=true&radius=12" alt="Contribution graph" width="100%"/>
 
 </div>
 
-Also used in energy projects: PV\*Sol, PVsyst, LabVIEW, Excel.
+## 🤝 Let's talk
 
-## `> AGENT ROADMAP`
-
-```text
-STAGE 1  LLM fundamentals ............................ [##########] done
-STAGE 2  APIs + function calling (LangChain) ......... [######----] in progress
-STAGE 3  Agents with LangGraph ....................... [##--------] next
-STAGE 4  RAG pipelines on energy data ................ [----------] queued
-STAGE 5  Hallucination + output evaluation ........... [----------] queued
-```
-
-> Edit the progress bars to match where you really are.
-
-## `> OPERATING PRINCIPLES`
-
-- **Start from the customer's problem**, not the model. The domain decides the approach.
-- **Ship working things.** A deployed demo beats a perfect notebook.
-- **Test on data the model has never seen.** (I once caught my own train/test mix-up before publishing.)
-- **Document so a stranger can run it.** Every repo gets a real README.
-
-## `> TELEMETRY`
+Hiring for an entry-level AI role, or building something at the edge of **AI and energy**? I'd like to hear about it. The fastest way to reach me is [email](mailto:Parthvaghasiya1711@gmail.com) or [LinkedIn](https://www.linkedin.com/in/parth-vaghasiya-3181b6337).
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Parth6755&show_icons=true&theme=tokyonight&hide_border=true&bg_color=02060f&title_color=22d3ee&icon_color=22d3ee&text_color=a5f3fc" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Parth6755&layout=compact&theme=tokyonight&hide_border=true&bg_color=02060f&title_color=22d3ee&text_color=a5f3fc" alt="Top languages"/>
+![Profile views](https://komarev.com/ghpvc/?username=Parth6755&style=flat-square&color=38bdf8&label=profile+views)
 
 </div>
 
-<img src="assets/footer.svg" alt="End of transmission" width="100%"/>
+<img src="assets/footer.svg" alt="" width="100%"/>
