@@ -7,16 +7,16 @@
 [![Email](https://img.shields.io/badge/Email-Say%20hello-5eead4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1530)](mailto:Parthvaghasiya1711@gmail.com)
 
 ![Location](https://img.shields.io/badge/📍%20Nürnberg,%20Germany-0b1530?style=flat-square)
-![Languages](https://img.shields.io/badge/🗣%20English%20C2%20·%20German%20B1%20·%20Hindi-0b1530?style=flat-square)
+![Languages](https://img.shields.io/badge/🗣%20English%20C1%20·%20German%20B2%20·%20Hindi-0b1530?style=flat-square)
 ![Looking for](https://img.shields.io/badge/🎯%20AI%20Engineer%20·%20Agentic%20AI%20·%20Forward%20Deployed-0b1530?style=flat-square)
 
 </div>
 
 ## 👋 About me
 
-I'm a **Master's student in Smart Energy Systems** at Hochschule Ansbach with a **Bachelor's in Mechanical Engineering**. These days I build **agentic AI**: multi-agent workflows in LangGraph, external tools connected over **MCP**, and FastAPI backends. Then I deploy them publicly so people can actually use them.
+I'm an **AI Engineer with over 2 years of professional experience** and a preceding internship. In industry I built the image-to-signal and data pipelines for a camera-based medical reader and an evaluated **RAG** system. I also build **agentic AI**: multi-agent workflows in LangGraph, external tools connected over **MCP**, and FastAPI backends, deployed publicly so people can actually use them. I'm completing a **Master's in Smart Energy Systems** at Hochschule Ansbach and hold a **Bachelor's in Mechanical Engineering**.
 
-I'm looking for an **entry-level role as AI Engineer, Agentic AI Engineer or Forward Deployed Engineer** in Germany. Bonus points if it touches the **energy sector**, where my domain background in photovoltaics and energy systems comes in.
+I'm looking for a **role as AI Engineer, Agentic AI Engineer or Forward Deployed Engineer** in Germany. Bonus points if it touches the **energy sector**, where my domain background in photovoltaics and energy systems comes in.
 
 ```python
 class Parth:
@@ -111,7 +111,7 @@ class Parth:
 ![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-0b1530?style=for-the-badge&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG%20%2B%20Embeddings-0b1530?style=for-the-badge)
 ![Tool Calling](https://img.shields.io/badge/Tool%20Calling-0b1530?style=for-the-badge)
-![OpenAI](https://img.shields.io/badge/Azure%20OpenAI-0078D4?style=for-the-badge&logo=openai&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![LangSmith](https://img.shields.io/badge/LangSmith%20·%20RAGAS%20·%20DeepEval-0b1530?style=for-the-badge)
 
 **⚙️ Backend, deployment and data**
@@ -148,8 +148,10 @@ class Parth:
 
 | Where | When and what |
 |---|---|
-| 🎓 **M.Sc. Smart Energy Systems**, Hochschule Ansbach | 04/2024 – present · AI, energy-system optimisation, energy economics, PV |
-| 🛠️ **Product Developer**, Engineius Technologies | 2024 – 2025 · camera and sensor reader for hormone test strips; turned image data into 0–255 intensity arrays for evaluation |
+| 🎓 **M.Sc. Smart Energy Systems**, Hochschule Ansbach | 03/2024 – present · AI, energy-system optimisation, energy economics, PV |
+| 🛠️ **Senior AI Engineer**, Engineius Technologies | 12/2024 – 12/2025 · camera-based reader for hormone test strips: ML pipeline, FastAPI/Streamlit app with Docker, RAG system evaluated with RAGAS and DeepEval |
+| 🛠️ **Junior AI Engineer**, Engineius Technologies | 12/2023 – 12/2024 · data and ML pipelines, computer vision components, model evaluation |
+| 🛠️ **Internship, AI & Machine Learning Engineering**, Engineius Technologies | 05/2023 – 11/2023 · machine learning, neural networks, deep learning |
 | ⚙️ **B.E. Mechanical Engineering**, Gujarat Technological University | 06/2019 – 05/2023 |
 | 📜 **EnergyNext Workshop**, Energy Economics | Feuchtwangen, Hochschule Ansbach |
 
@@ -165,7 +167,7 @@ class Parth:
 
 ## 🤝 Let's talk
 
-Hiring for an entry-level AI role, or building something at the edge of **AI and energy**? I'd like to hear about it. The fastest way to reach me is [email](mailto:Parthvaghasiya1711@gmail.com) or [LinkedIn](https://www.linkedin.com/in/parth-vaghasiya-3181b6337).
+Hiring for an AI role, or building something at the edge of **AI and energy**? I'd like to hear about it. The fastest way to reach me is [email](mailto:Parthvaghasiya1711@gmail.com) or [LinkedIn](https://www.linkedin.com/in/parth-vaghasiya-3181b6337).
 
 <div align="center">
 
