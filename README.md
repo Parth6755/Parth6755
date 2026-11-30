@@ -38,6 +38,21 @@ class Parth:
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### ⚙️ [AngebotsPilot](https://github.com/Parth6755/angebotspilot) · [live demo](https://angebotspilot-295866952622.europe-west1.run.app/)
+**From customer email and technical drawing to a checked quote.** Built for machine shops: a LangGraph workflow shows the source of every value, asks a person when sources contradict each other, reaches the ERP over its own MCP server and prices in plain Python without an LLM. 100 synthetic test cases run as a CI quality gate: all 41 built-in traps detected, no silent errors.
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-0b1530?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)
+![Cloud Run](https://img.shields.io/badge/●%20live%20on%20Cloud%20Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🔬 [ResearchMind AI](https://github.com/Parth6755/researchmind-ai)
